@@ -141,6 +141,12 @@ Enables /log command to monitor events via chat and overlays
 /carpet commandLog true
 ```
 
+## commandDistance
+Enables /distance command to measure in game distance between points
+```
+/carpet commandDistance true
+```
+
 ## commandCameramode
 Enables /c and /s commands to quickly switch between camera and survival modes
 ```
