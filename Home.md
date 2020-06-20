@@ -169,6 +169,7 @@ Pistons, Glass and Sponge can be broken faster with their appropriate tools
 fill/clone/setblock and structure blocks cause block updates
 ```
 /carpet fillUpdates true
+```
 
 ## pushLimit
 Customizable piston push limit
