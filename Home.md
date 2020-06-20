@@ -135,10 +135,22 @@ Enables /spawn command for spawn tracking
 /carpet commandSpawn false
 ```
 
+## commandLog
+Enables /log command to monitor events via chat and overlays
+```
+/carpet commandLog true
+```
+
 ## commandCameramode
 Enables /c and /s commands to quickly switch between camera and survival modes
 ```
 /carpet commandCameramode true
+```
+
+## commandDraw
+Enables /draw commands
+```
+/carpet commandDraw true
 ```
 
 ## carpets
@@ -152,6 +164,11 @@ Pistons, Glass and Sponge can be broken faster with their appropriate tools
 ```
 /carpet missingTools false
 ```
+
+## fillUpdates
+fill/clone/setblock and structure blocks cause block updates
+```
+/carpet fillUpdates true
 
 ## pushLimit
 Customizable piston push limit
