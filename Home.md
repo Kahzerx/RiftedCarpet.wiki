@@ -141,6 +141,12 @@ Enables /log command to monitor events via chat and overlays
 /carpet commandLog true
 ```
 
+## defaultLoggers
+sets these loggers in their default configurations for all new players
+```
+/carpet defaultLoggers none
+```
+
 ## commandDistance
 Enables /distance command to measure in game distance between points
 ```
@@ -157,6 +163,12 @@ Enables /c and /s commands to quickly switch between camera and survival modes
 Enables /draw commands
 ```
 /carpet commandDraw true
+```
+
+## commandPlayer
+Enables /player command to control/spawn players
+```
+/carpet commandPlayer true
 ```
 
 ## carpets
@@ -199,6 +211,18 @@ Customizable fill/clone volume limit
 Customizable forceload chunk limit
 ```
 /carpet forceloadLimit 256
+```
+
+## onePlayerSleeping
+One player is required on the server to cause night to pass
+```
+/carpet onePlayerSleeping false
+```
+
+## rotatorBlock
+Cactus in dispensers rotates blocks
+```
+/carpet rotatorBlock false
 ```
 
 ## renewableCoral
