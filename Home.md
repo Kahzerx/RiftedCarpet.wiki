@@ -153,16 +153,34 @@ Enables /distance command to measure in game distance between points
 /carpet commandDistance true
 ```
 
+## commandInfo
+Enables /info command for blocks
+```
+/carpet commandInfo true
+```
+
 ## commandCameramode
 Enables /c and /s commands to quickly switch between camera and survival modes
 ```
 /carpet commandCameramode true
 ```
 
+## commandPerimeterInfo
+Enables /perimeterinfo command that scans the area around the block for potential spawnable spots
+```
+/carpet commandPerimeterInfo true
+```
+
 ## commandDraw
 Enables /draw commands
 ```
 /carpet commandDraw true
+```
+
+## commandScript
+Enables /script command
+```
+/carpet commandScript true
 ```
 
 ## commandPlayer
