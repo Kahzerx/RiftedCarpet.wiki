@@ -195,6 +195,12 @@ Enables /player command to control/spawn players
 /carpet commandPlayer true
 ```
 
+## commandTrackAI
+Allows to track mobs AI via /track command
+```
+/carpet commandTrackAI true
+```
+
 ## carpets
 Placing carpets may issue carpet commands for non-op players
 ```
