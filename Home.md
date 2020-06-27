@@ -135,6 +135,12 @@ Enables /spawn command for spawn tracking
 /carpet commandSpawn false
 ```
 
+## commandTick
+Enables /tick command to control game clocks
+```
+/carpet commandTick true
+```
+
 ## commandLog
 Enables /log command to monitor events via chat and overlays
 ```
